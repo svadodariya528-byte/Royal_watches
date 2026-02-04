@@ -1,0 +1,42 @@
+# WordPress Core
+/wp-admin/
+/wp-includes/
+/wp-content/uploads/
+/wp-content/upgrade/
+/wp-content/backup-db/
+/wp-content/cache/
+/wp-content/backups/
+
+# Configuration - NEVER UPLOAD
+wp-config.php
+wp-config-local.php
+.htaccess
+.env
+
+# Uploads & Media
+/wp-content/uploads/*
+!/wp-content/uploads/.gitkeep
+
+# Logs
+*.log
+error_log
+access_log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+vendor/
+
+# Cache
+/wp-content/cache/
+/wp-content/advanced-cache.php
+/wp-content/wp-cache-config.php
